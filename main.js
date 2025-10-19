@@ -1,6 +1,6 @@
 "use strict";
 
-const { Plugin, parseYaml } = window.require("obsidian");
+const { Plugin, parseYaml } = require("obsidian");
 
 class FamilyTreePlugin extends Plugin {
 	onload() {
