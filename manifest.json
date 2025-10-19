@@ -1,0 +1,10 @@
+{
+  "id": "family-tree",
+  "name": "Family Tree",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Crea e visualizza alberi genealogici tramite blocchi di codice YAML.",
+  "author": "Codex",
+  "authorUrl": "https://obsidian.md",
+  "isDesktopOnly": false
+}
